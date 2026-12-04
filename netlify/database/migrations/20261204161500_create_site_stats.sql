@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS site_stats (
+  key TEXT PRIMARY KEY,
+  value BIGINT NOT NULL DEFAULT 0,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+INSERT INTO site_stats (key, value)
+VALUES ('visits', 0)
+ON CONFLICT (key) DO NOTHING;
