@@ -129,21 +129,3 @@ fetch("/api/reels")
     renderReels(merged, true);
   })
   .catch(() => {});
-
-// Live visitor count (counts once per browser session)
-(() => {
-  const statEl = document.getElementById("visitStat");
-  const countEl = document.getElementById("visitCount");
-  if (!statEl || !countEl) return;
-  let alreadyCounted = false;
-  try { alreadyCounted = sessionStorage.getItem("sk_visited") === "1"; } catch {}
-  fetch("/api/visits", { method: alreadyCounted ? "GET" : "POST" })
-    .then(r => (r.ok ? r.json() : null))
-    .then(data => {
-      if (!data || typeof data.visits !== "number") return;
-      if (!alreadyCounted) { try { sessionStorage.setItem("sk_visited", "1"); } catch {} }
-      countEl.textContent = data.visits.toLocaleString("en-IN");
-      statEl.classList.remove("hidden");
-    })
-    .catch(() => {});
-})();

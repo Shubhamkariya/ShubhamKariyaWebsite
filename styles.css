@@ -41,7 +41,7 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;letter-sp
 .lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:540px;margin-bottom:32px}
 .lead b{color:var(--ink);font-weight:600}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.hero-stats{list-style:none;display:flex;flex-wrap:wrap;gap:28px 36px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.hero-stats{list-style:none;display:flex;gap:36px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
 .hero-stats b{display:block;font-family:"Space Grotesk";font-size:34px;color:var(--acc)}
 .hero-stats span{color:var(--mute);font-size:13px}
 .portrait-wrap{position:relative;border-radius:28px;overflow:visible;aspect-ratio:4/5;max-width:440px;margin-left:auto}
