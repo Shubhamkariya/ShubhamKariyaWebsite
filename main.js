@@ -1,6 +1,7 @@
 // ===== Edit your links here =====
 const LINKS = {
   instagram: "https://www.instagram.com/shubham.in.prod/",
+  topmate: "https://topmate.io/shubhamkariya/",
   youtube: "", // add your channel URL here to show the YouTube link
 };
 
@@ -81,11 +82,20 @@ document.querySelectorAll(".chip").forEach(chip => chip.addEventListener("click"
   applyFilter();
 }));
 
+function track(event, params = {}) {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event, ...params });
+}
+document.querySelectorAll("[data-track]").forEach(el => {
+  el.addEventListener("click", () => track(el.dataset.track, { label: el.textContent.trim() }));
+});
+
 // Modal: plays the real reel via Instagram's official embed
 const modal = document.getElementById("reelModal");
 const frameBox = document.getElementById("modalFrame");
 const modalLink = document.getElementById("modalLink");
 function openModal(r) {
+  track("watch_reel", { reel_id: r.ig, reel_title: r.title });
   frameBox.innerHTML = `<iframe src="https://www.instagram.com/reel/${encodeURIComponent(r.ig)}/embed/" allowtransparency="true" allow="autoplay; encrypted-media" loading="lazy" title="${escapeHtml(r.title)}"></iframe>`;
   modalLink.href = r.permalink || `https://www.instagram.com/reel/${encodeURIComponent(r.ig)}/`;
   modal.showModal();
