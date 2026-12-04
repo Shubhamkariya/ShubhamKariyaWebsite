@@ -83,8 +83,12 @@ document.querySelectorAll(".chip").forEach(chip => chip.addEventListener("click"
 }));
 
 function track(event, params = {}) {
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event, ...params });
+  if (typeof window.gtag === "function") {
+    window.gtag("event", event, params);
+  } else {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event, ...params });
+  }
 }
 document.querySelectorAll("[data-track]").forEach(el => {
   el.addEventListener("click", () => track(el.dataset.track, { label: el.textContent.trim() }));
