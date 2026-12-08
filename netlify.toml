@@ -2,6 +2,16 @@
   command = "npm run build"
   publish = "build"
 
+[[redirects]]
+  from = "/gcc"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/playbooks"
+  to = "/gcc.html"
+  status = 200
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
