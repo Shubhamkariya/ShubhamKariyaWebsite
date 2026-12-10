@@ -43,9 +43,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <header class="nav" id="top">
   <a href="/" class="logo"><span class="logo-mark">SK</span><span>shubham<b>.</b>kariya</span></a>
   <nav class="nav-links" aria-label="Main">
+    <a href="#projects">AI &amp; Backend Projects</a>
     <a href="#gcc">40 GCCs Sheet</a>
-    <a href="#plan">6-Month Google Plan</a>
-    <a href="#notice">90-Day Notice &amp; AI Projects</a>
+    <a href="#plan">6-Mo Plan &amp; Free AI</a>
+    <a href="#notes">HLD Notes &amp; Tool Kit</a>
     <a href="/">All Reels</a>
   </nav>
   <a href="https://www.instagram.com/shubham.in.prod/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Follow @shubham.in.prod</a>
@@ -55,13 +56,94 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- PLAYBOOK HERO -->
   <section class="pb-hero">
     <p class="eyebrow"><span class="dot"></span> 3-Yr BSc → Atos → Deloitte → Google SWE · Free Resource Hub</p>
-    <h1>India <span class="hl">₹30L–₹75L+ GCCs</span> &amp; Big Tech Playbooks</h1>
-    <p class="lead">Everything promised in my Instagram Reels — searchable <b>40-company GCC switch sheet</b>, my <b>2-jump Google roadmap</b>, <b>90-day notice scripts</b>, and <b>shortlist-ready AI projects</b>.</p>
+    <h1>Production <span class="hl">AI Blueprints, 40 GCCs</span> &amp; Switch Playbooks</h1>
+    <p class="lead">Everything promised in my Instagram Reels &amp; Auto-DMs — <b>3 production-grade AI &amp; backend project blueprints</b>, searchable <b>40-company India GCC sheet</b>, <b>6-month Google roadmap + 4 free AI tools</b>, and <b>System Design notes</b>.</p>
     <div class="pb-jump-tabs" role="navigation" aria-label="Playbook sections">
-      <a href="#gcc" class="btn btn-primary btn-sm">🏢 40 High-Paying GCCs</a>
-      <a href="#plan" class="btn btn-ghost btn-sm">🗺️ 6-Month Google &amp; 2-Jump Plan</a>
-      <a href="#notice" class="btn btn-ghost btn-sm">⚡ 90-Day Notice &amp; 2026 AI Projects</a>
+      <a href="#projects" class="btn btn-primary btn-sm">🚀 3 AI &amp; Backend Project Blueprints ("PROJECT")</a>
+      <a href="#gcc" class="btn btn-ghost btn-sm">🏢 40 High-Paying GCCs ("GCC")</a>
+      <a href="#plan" class="btn btn-ghost btn-sm">🗺️ 6-Mo Plan &amp; 4 Free AI Tools ("PLAN")</a>
+      <a href="#notes" class="btn btn-ghost btn-sm">🧠 HLD Notes &amp; Free Tool Kit ("NOTES" / "TOOL")</a>
       <a href="https://topmate.io/shubhamkariya/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">🗓️ 1:1 Resume / Mock Call ↗</a>
+    </div>
+  </section>
+
+  <!-- SECTION 0: 3 PRODUCTION AI & BACKEND PROJECT BLUEPRINTS + 4-SENTENCE FRAMING GUIDE -->
+  <section class="section pb-section" id="projects">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Keywords: "PROJECT" &amp; "PROJECTS"</p>
+        <h2>3 Production-Grade AI &amp; Backend Project Blueprints (2026)</h2>
+      </div>
+    </div>
+
+    <div class="pb-tip">
+      <strong>⚡ Why Generic Wrappers Get Rejected:</strong> Recruiters skip 40-line <i>"Chat with PDF"</i> clones and <i>"Used ChatGPT"</i> bullets. Any <b>one</b> of the three architectures below — shipped with real latency, cost, and evaluation numbers — outperforms ten tutorial clones.
+    </div>
+
+    <div class="pb-grid-3" style="margin-bottom:20px">
+      <article class="pb-card featured">
+        <span class="pb-pill">Blueprint 01 · AI + Search</span>
+        <h3>Benchmarked Hybrid RAG &amp; Reranker</h3>
+        <p>Enterprise knowledge retrieval service engineered for measurable recall, low latency, and zero silent regressions.</p>
+        <ul>
+          <li><b>Stack:</b> FastAPI / Go · Postgres <code>pgvector</code> + BM25 lexical fusion · Cross-Encoder Reranker · Redis semantic cache.</li>
+          <li><b>Prod Guardrails:</b> Citation grounding check + 100-question golden eval suite run in GitHub Actions on every prompt/chunking diff.</li>
+          <li><b>Target Metrics to Measure:</b> <code>Recall@5: 64% → 89%</code> · <code>p95 latency &lt; 420ms</code> · <code>38% LLM cost cut</code> via semantic cache hits.</li>
+        </ul>
+      </article>
+
+      <article class="pb-card featured">
+        <span class="pb-pill">Blueprint 02 · Agentic Systems</span>
+        <h3>Guardrailed Multi-Tool MCP Agent</h3>
+        <p>Model-agnostic engineering workflow agent that survives provider model sunsets and prevents runaway API bills.</p>
+        <ul>
+          <li><b>Stack:</b> Python / TypeScript MCP Server · Internal <b>Model-Agnostic Router</b> (Gemini / Claude / OpenAI automatic fallback).</li>
+          <li><b>Prod Guardrails:</b> Scoped RBAC tool permissions, hard per-run token &amp; loop caps, structured JSON audit trail, and 50-case eval gate.</li>
+          <li><b>Target Metrics to Measure:</b> <code>Zero downtime</code> on simulated provider failure · <code>$0 runaway loop spend</code> · <code>94% tool-call accuracy</code>.</li>
+        </ul>
+      </article>
+
+      <article class="pb-card featured">
+        <span class="pb-pill">Blueprint 03 · Distributed Backend</span>
+        <h3>Idempotent Event-Driven AI Worker</h3>
+        <p>High-throughput asynchronous processing pipeline built the way FinTech GCCs and Big Tech run background workloads.</p>
+        <ul>
+          <li><b>Stack:</b> Java Spring Boot / Go / Node · Kafka or BullMQ · Redis idempotency locks · SSE live status stream.</li>
+          <li><b>Prod Guardrails:</b> Idempotency keys (zero duplicate writes on retry), exponential backoff + circuit breaker, dead-letter queue &amp; Prometheus metrics.</li>
+          <li><b>Target Metrics to Measure:</b> <code>1,000+ concurrent jobs</code> · <code>0 duplicate executions</code> · <code>99.9% completion under injected 5xx faults</code>.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pb-grid-2">
+      <article class="pb-card">
+        <span class="pb-pill">Interview Framing Guide</span>
+        <h3>The 4-Sentence Formula to Explain Your Project in 60s</h3>
+        <p>When an interviewer asks <i>"Tell me about your project,"</i> never start with <i>"I used React, Node, and MongoDB."</i> Use this 4-sentence Google-style structure:</p>
+        <ul>
+          <li><b>1. The Bottleneck:</b> What was slow, broken, manual, or expensive for users before you built this?</li>
+          <li><b>2. Architecture Choice:</b> What did you design, and <i>why</i> did you pick X over Y (e.g. Hybrid BM25+Vector over plain cosine search)?</li>
+          <li><b>3. Hardest Trade-Off Solved:</b> One race condition, cache stampede, model timeout, or failure mode you hit and fixed.</li>
+          <li><b>4. Hard Proof:</b> Close with one concrete number — <code>p95 latency dropped 42%</code>, <code>eval accuracy hit 91%</code>, or <code>manual triage cut by 6 hrs/week</code>.</li>
+        </ul>
+      </article>
+
+      <article class="pb-card">
+        <span class="pb-pill">Prod AI Safety Checklist</span>
+        <h3>AGENTS.md &amp; 10-Second Secret-Leak Guardrails</h3>
+        <p>Before shipping with Cursor, Claude Code, or Antigravity, lock down your repo so "20 mins vibe-coded" never becomes "6 hours on-call":</p>
+        <ul>
+          <li><b>Lock Repo Rules in <code>AGENTS.md</code>:</b> Document architecture boundaries, required unit/eval tests, p95 budgets, and forbidden patterns at repo root.</li>
+          <li><b>Block <code>.env</code> Context Leaks:</b> Add <code>.env*</code>, <code>*.pem</code>, and <code>*credentials*</code> to both <code>.cursorignore</code> and <code>.aiexclude</code> + enable GitHub Push Protection.</li>
+          <li><b>Explain Every Line Rule:</b> Never merge an AI-generated diff you cannot explain line-by-line in a production postmortem.</li>
+        </ul>
+        <div class="pb-code"># .cursorignore / .aiexclude (10-second security fix)
+.env
+.env.*
+*.pem
+*credentials*.json
+secrets/</div>
+      </article>
     </div>
   </section>
 
@@ -170,13 +252,70 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </article>
 
       <article class="pb-card">
-        <span class="pb-pill">Resume &amp; AI Portfolio</span>
-        <h3>3 AI Engineering Projects Recruiters Actually Shortlist</h3>
-        <p>Delete generic <i>"Used ChatGPT"</i> or 40-line PDF wrapper clones. Ship one production-grade system instead:</p>
+        <span class="pb-pill">Free AI Stack · Day 34 Reel</span>
+        <h3>4 Free AI Tools Replacing ₹5,000/Mo Paid Apps</h3>
+        <p>Stop burning ₹5,000/month on overlapping AI subscriptions when these 4 free tools actually beat them for engineering &amp; learning:</p>
         <ul>
-          <li><b>1. Benchmarked Hybrid RAG Service:</b> BM25 + Vector search + cross-encoder reranker over 10k+ docs with automated recall/hallucination evals &amp; p95 latency metrics.</li>
-          <li><b>2. Guardrailed MCP Workflow Agent:</b> Scoped tool permissions (RBAC), deterministic fallback routing, audit logging, and strict token cost budgets.</li>
-          <li><b>3. Async Event-Driven AI Worker:</b> Queue-backed streaming pipeline with Redis semantic caching, retries, and circuit breakers on LLM timeouts.</li>
+          <li><b>1. Google NotebookLM (₹0):</b> Drop 10 PDFs, docs, or YouTube links inside — builds a private citation-backed AI tutor + 2-person audio podcast.</li>
+          <li><b>2. Google AI Studio (₹0):</b> Test flagship Gemini models, long context windows, and structured JSON/tool outputs without a ₹2,000/mo chat plan.</li>
+          <li><b>3. Gamma (Free Tier):</b> Paste rough engineering bullet points and generate clean architecture or sprint decks in 40 seconds.</li>
+          <li><b>4. Claude Artifacts + Bolt.new:</b> Turn one plain-English prompt into a live clickable UI prototype or full-stack web app in minutes.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SYSTEM DESIGN NOTES, GOOGLE PREP SPLIT & FREE LOCAL HLD TOOL KIT -->
+  <section class="section pb-section" id="notes">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Keywords: "NOTES" · "TOOL" · "PREP" · "HLD"</p>
+        <h2>System Design Notes, Free HLD Tool Kit &amp; Google Prep Split</h2>
+      </div>
+    </div>
+
+    <div class="pb-grid-2" style="margin-bottom:20px">
+      <article class="pb-card featured">
+        <span class="pb-pill">Keyword: "TOOL" · Free HLD Simulator</span>
+        <h3>Free Local System Design Practice Setup + 10 Prompts</h3>
+        <p>Passive video watching fails under a 45-minute interview clock. Run this free active simulation every weekend:</p>
+        <ul>
+          <li><b>Setup (2 mins):</b> Open <a href="https://excalidraw.com/" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:underline">Excalidraw</a> + load the free <i>System Design / AWS Architecture</i> component library (Load Balancers, Kafka, Redis, Sharded DBs).</li>
+          <li><b>35-Min Recorded Rule:</b> Pick 1 prompt below, set a 35-min timer, and record your screen + mic talking through bottlenecks out loud. Watching 1 playback fixes more habits than reading 10 blogs.</li>
+          <li><b>Top 10 SDE-1/SDE-2 Prompts:</b> 1) UPI 2-Sec Payment Switch · 2) WhatsApp Offline Delivery · 3) S3/YouTube 10GB Multipart Upload · 4) Distributed Rate Limiter · 5) Swiggy Nearest Driver Geo-Match · 6) Multi-Channel Notification Fan-Out · 7) Redis Cache Stampede Protection · 8) OAuth 2.0 + PKCE Login · 9) URL Shortener at 100k RPS · 10) Idempotent Webhook Billing Worker.</li>
+        </ul>
+      </article>
+
+      <article class="pb-card featured">
+        <span class="pb-pill">Keyword: "PREP" · Deloitte → Google</span>
+        <h3>My 50 / 30 / 20 Google SWE Interview Prep Split</h3>
+        <p>Grinding 600 random LeetCode problems is the slowest way to prepare. Use this balanced split instead:</p>
+        <ul>
+          <li><b>50% Pattern-Based Coding (12 Patterns):</b> Sliding Window, Two Pointers, HashMaps, Binary Search on Answer, Trees, BFS/DFS, Topological Sort, Heaps, Tries, Backtracking, Intervals &amp; 1D/2D DP — write bug-free code in 20 mins while explaining trade-offs out loud.</li>
+          <li><b>30% System Design &amp; Resume Depth:</b> Know the exact caching, DB indexing, concurrency, and failure modes of every system listed on your own resume.</li>
+          <li><b>20% Googleyness &amp; Quantified Stories:</b> Prepare 5 concrete stories (ambiguity, conflict, prod outage, ownership, trade-off) backed by hard metrics.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pb-grid-2">
+      <article class="pb-card">
+        <span class="pb-pill">Keyword: "NOTES" · 12 HLD Building Blocks</span>
+        <h3>The Only 12 Concepts Covering 90% of HLD Rounds</h3>
+        <ul>
+          <li><b>Group 1 — Traffic &amp; Edge:</b> DNS resolution · CDN edge caching · L4/L7 Load Balancers · API Gateway &amp; Token-Bucket Rate Limiting.</li>
+          <li><b>Group 2 — Storage &amp; Speed:</b> B-Tree/LSM SQL Indexing vs NoSQL Partitioning · Consistent Hashing · Redis Cache Invalidation &amp; Single-Flight locks · S3 Object Storage.</li>
+          <li><b>Group 3 — Async &amp; Reliability:</b> Kafka (log replay) vs RabbitMQ (task routing) · Payment Idempotency Keys · Circuit Breakers · CAP &amp; PACELC trade-offs.</li>
+        </ul>
+      </article>
+
+      <article class="pb-card">
+        <span class="pb-pill">Series Quick-Notes · UPI · Redis · S3</span>
+        <h3>3 High-Frequency Bite-Sized Architecture Flows</h3>
+        <ul>
+          <li><b>UPI 1.8s Settlement (4 Servers):</b> <code>GPay/PhonePe App → Partner PSP Bank → NPCI Central Switch (VPA lookup) → Issuer CBS Debit + Acquirer CBS Credit → Async Soundbox Webhook</code>.</li>
+          <li><b>Why 1-Thread Redis Hits 100k+ OPS/s:</b> In-memory RAM (nanoseconds, zero disk seek on hot path) + zero mutex lock contention + <code>epoll</code>/<code>kqueue</code> I/O multiplexing across thousands of sockets.</li>
+          <li><b>S3 / YouTube 10GB Multipart Upload:</b> Pre-signed URLs bypass your app server → client slices into 8 MB parallel chunks → each chunk returns an <code>ETag</code> (only failed chunk #42 retries) → atomic server stitch.</li>
         </ul>
       </article>
     </div>
@@ -300,6 +439,16 @@ document.querySelectorAll("#tierFilters .chip").forEach(btn => btn.addEventListe
 
 searchEl.addEventListener("input", renderTable);
 renderTable();
+
+// Auto-scroll clean pathname aliases (/projects, /plan, /notes, /tools) when no explicit #hash is set
+if (!location.hash) {
+  const p = location.pathname.replace(/\/+$/, "");
+  const map = { "/projects": "projects", "/project": "projects", "/plan": "plan", "/roadmap": "plan", "/notes": "notes", "/tools": "notes", "/prep": "notes" };
+  const targetId = map[p];
+  if (targetId && document.getElementById(targetId)) {
+    requestAnimationFrame(() => document.getElementById(targetId).scrollIntoView({ behavior: "smooth" }));
+  }
+}
 </script>
 </body>
 </html>

@@ -7,6 +7,7 @@ const LINKS = {
 
 // ===== Fallback reels (used immediately while /api/reels loads, or before IG_ACCESS_TOKEN is set) =====
 const FALLBACK_REELS = [
+  { slug: "free-ai-tools", ig: "DgsUKVaxOIW", title: "4 free AI tools replacing ₹5,000/mo apps",      tag: "ai" },
   { slug: "no-btech",     ig: "DggzsSTzeGi", title: "No B.Tech. No IIT. 3-year BSc → Google",       tag: "career" },
   { slug: "freshers",     ig: "DgePS7ZzkDW", title: "Why 90% of freshers get rejected in 2026",      tag: "career" },
   { slug: "ai-ladder",    ig: "DgbkQLwzAA9", title: "The 3-level AI skill ladder in IT",             tag: "ai" },

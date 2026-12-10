@@ -226,6 +226,13 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;letter-sp
 .pb-card li{padding-left:22px;position:relative}
 .pb-card li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
 .pb-card code{padding:2px 7px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);font-size:13px;color:var(--acc)}
+.pb-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pb-code{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#e5e7eb;overflow-x:auto;white-space:pre-wrap}
+.offers-4{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){
+  .pb-grid-3{grid-template-columns:1fr}
+  .offers-4{grid-template-columns:1fr}
+}
 @media (max-width:860px){
   .pb-grid-2{grid-template-columns:1fr}
 }

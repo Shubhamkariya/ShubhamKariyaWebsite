@@ -12,6 +12,41 @@
   to = "/gcc.html"
   status = 200
 
+[[redirects]]
+  from = "/projects"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/project"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/plan"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/roadmap"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/notes"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/tools"
+  to = "/gcc.html"
+  status = 200
+
+[[redirects]]
+  from = "/prep"
+  to = "/gcc.html"
+  status = 200
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
