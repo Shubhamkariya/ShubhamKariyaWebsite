@@ -161,6 +161,17 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;letter-sp
 .reveal.in{opacity:1;transform:none}
 
 /* responsive */
+/* START HERE: 6-month plan */
+.plan{padding-top:56px;padding-bottom:40px}
+.plan-steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:8px 0 22px}
+.plan-steps li{padding:22px 18px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.plan-m{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--acc);color:#111;padding:3px 8px;border-radius:6px;margin-bottom:12px}
+.plan-steps h3{font-size:20px;margin-bottom:6px}
+.plan-steps p{color:var(--mute);font-size:15px}
+.plan-note{font-weight:600;margin-bottom:22px}
+@media (max-width:980px){.plan-steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.plan-steps{grid-template-columns:1fr}}
+
 @media (max-width:980px){
   .gallery{grid-template-columns:repeat(2,1fr)}
   .hero{grid-template-columns:1fr;padding-top:40px}
