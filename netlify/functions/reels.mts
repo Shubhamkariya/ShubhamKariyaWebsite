@@ -1,5 +1,6 @@
 import type { Config, Context } from "@netlify/functions";
 import { getStore } from "@netlify/blobs";
+import { createHash } from "node:crypto";
 
 interface IgMediaItem {
   id: string;
@@ -50,15 +51,22 @@ function extractShortcode(permalink?: string): string | null {
 }
 
 async function getAccessToken(): Promise<string | null> {
+  const envToken = Netlify.env.get("IG_ACCESS_TOKEN")?.trim() || null;
+  if (!envToken) return null;
+  // Prefer the auto-refreshed token (see refresh-ig-token.mts), but only if it
+  // was made from the token currently in Netlify. A token pasted by hand wins.
   try {
-    const store = getStore("ig-auth");
-    const saved = await store.get("token");
-    if (saved && saved.trim()) return saved.trim();
+    const store = getStore({ name: "ig-auth", consistency: "strong" });
+    const saved = (await store.get("token", { type: "json" })) as
+      | { token?: string; source?: string }
+      | null;
+    if (saved?.token && saved.source === createHash("sha256").update(envToken).digest("hex")) {
+      return saved.token;
+    }
   } catch {
-    // Blobs unavailable locally or not yet seeded; fall back to env var
+    // Blobs unavailable or nothing saved yet; fall back to the env var
   }
-  const envToken = Netlify.env.get("IG_ACCESS_TOKEN");
-  return envToken ? envToken.trim() : null;
+  return envToken;
 }
 
 export default async (_req: Request, _context: Context) => {
